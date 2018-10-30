@@ -7,6 +7,3 @@ This document describes how we run projects and the project boards.
 * Two developers must review and approve each pull request before it's merged in. If the issue requires changes move the card to the **In Progress** column. If two developers have approved the pull request then tag the pull request with the **needs merge** label.
 * Once that pull request is merged move the card to **Completed**.
 * If we decide against completing an issue or an issue is moved to another sprint then move any associated card into the **Won't Do / Abandoned** column.
-
-
-It's strongly recommended that at least one of those reviewers has not been involved with the issue (who may be able to catch a problem that the issue developers may have overlooked)
