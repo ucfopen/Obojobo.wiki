@@ -9,7 +9,7 @@
 * When you start working on a feature assign yourself to the issue and move the issue in the project board to **In progress**. Create an issue branch on your fork of the main repository.
 ***
 
-* When the feature is ready for review, create a pull request to merge your fork's issue into the main repository's dev branch for that sprint. Remove the issue card from the project board and add a card for the pull request to the **Needs Reviews** column.
+* When the feature is ready for review, create a pull request to merge your fork's issue into the main repository's dev branch for that sprint. Remove the issue card from the project board and add a card for the pull request to the **Needs Reviews** column. Make sure to leave a comment referencing the issue on the pull request itself. Preferably using the convention `closes #issueNumber` (https://help.github.com/articles/closing-issues-using-keywords)
 ***
 
 * Two developers must review and approve a pull request before it's merged in. If the pull request requires changes move the pull request card to the **In Progress** column. If two developers have approved the pull request then tag the pull request with the **needs merge** label.
