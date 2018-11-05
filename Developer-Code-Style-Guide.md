@@ -26,6 +26,17 @@ For your variables
 
 (There is a difference in scope to be aware of: `let` is scoped to the nearest closing block while `var` is scoped to the nearest function block. [More info](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav))
 
+Use multi-line declarations instead of comma separated declarations
+```
+// do this
+let foo
+let bar
+```
+```
+// don't do this
+let foo, bar
+```
+
 ## Initial value of variables, use of `null` and `undefined`
 
 * If it's possible that a variable won't be set or that a function could not return an expected value `null` should be set or returned. The idea is that `null` is an intentional value that means that something was intentionally not set or was intentionally not found. `undefined` in comparison would mean that something was unintentionally not found. No value or function should set or return `undefined`, and if this does happen it should be expected to be a bug.
