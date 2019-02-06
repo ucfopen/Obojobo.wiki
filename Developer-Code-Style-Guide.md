@@ -2,7 +2,7 @@
 
 ## Linting
 
-Linting is provided by [eslint](https://eslint.org/). [Install a plugin for your editor of choice](https://eslint.org/docs/user-guide/integrations) to view the linting errors. Linting rules are not enforced (currently) but should be followed. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
+Linting is provided by [eslint](https://eslint.org/). [Install a plugin for your editor of choice](https://eslint.org/docs/user-guide/integrations) to view the linting errors. Linting rules are enforced and your code must past the linter to be merged in. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
 
 ## Function naming conventions
 
@@ -13,7 +13,7 @@ For functions that return values consider using one of the following:
 
 ## Variable naming conventions
 
-* `isSomething` - Boolean flags - all boolean flags must be prefixed with `is`.
+* `isSomething` - Boolean flags - all boolean flags should be prefixed with `is`.
 * `someEl`- DOM or JSX element reference. All element references must be postfixed with `El`.
 
 ## `var`, `let` and `const`
@@ -26,7 +26,7 @@ For your variables
 
 (There is a difference in scope to be aware of: `let` is scoped to the nearest closing block while `var` is scoped to the nearest function block. [More info](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav))
 
-Use multi-line declarations instead of comma separated declarations
+Use multi-line declarations instead of comma-separated declarations
 ```
 // do this
 let foo
@@ -158,7 +158,7 @@ But don't nest ternaries!
 let className = score === 100 ? 'is-correct' : (score === 0 ? 'is-not-correct' : 'is-partially-correct')
 ```
 
-One ternary per line please.
+One ternary per line, please.
 
 **And don't do this:**
 
@@ -191,7 +191,7 @@ if(score === 100) {
 }
 ```
 
-However switch statements are generally preferred over if/else statements when testing for a single condition. Since the code above is only testing for score we can rewrite this using a switch:
+However, switch statements are generally preferred over if/else statements when testing for a single condition. Since the code above is only testing for `score` we can rewrite this using a switch:
 
 **This is best:**
 
@@ -289,7 +289,7 @@ Here we check for required conditions at the top of a function and return early 
 
 ## Newlines
 
-To aid in readability add in newlines to separate logical blocks of code, for example:
+To aid in readability add in new lines to separate logical blocks of code, for example:
 
 **Don't do this:**
 
@@ -446,7 +446,7 @@ Here we only need to test that `insertScore`, `insertEvent` and `createEvent` we
 
 ## Code comments & function names
 
-Ideally function names should be clear and code should be self-documented when possible. Additionaly code comments are always recommended and preferred with one exception - if the code comment is made redundant by the code it is commenting it should be omitted.
+Ideally, function names should be clear and code should be self-documented when possible. Additionally code comments are always recommended and preferred with one exception - if the code comment is made redundant by the code it is commenting it should be omitted.
 
 Some examples:
 
@@ -468,7 +468,7 @@ getData(arr) {
 let score = getData().largest
 ```
 
-It is not clear what type of `data` is returned from `getData`. `arr` is a non-helpful variable as it only tells us that we expect an array and not what that array should contain. Additonally the comment doesn't not provide any additional information that cannot be understood from the code itself.
+It is not clear what type of `data` is returned from `getData`. `arr` is a non-helpful variable as it only tells us that we expect an array and not what that array should contain. Additionally, the comment doesn't provide any additional information that cannot be understood from the code itself.
 
 Instead, **Do this:**
 
@@ -492,7 +492,7 @@ These name changes add clarity to what the function does and expects. The commen
 
 ## DRY - Don't repeat yourself
 
-Duplicate code will bite you (or another developer) as it would be easy to forget or miss that a piece of code your are updating has a counterpart that also needs updating. Duplicate code should be moved into its own function or the code should be reorganized so that duplicate code is no longer needed.
+Duplicate code will bite you (or another developer) as it would be easy to forget or miss that a piece of code you are updating has a counterpart that also needs updating. Duplicate code should be moved into its own function or the code should be reorganized so that duplicate code is no longer needed.
 
 Example: **Don't do this**:
 
@@ -648,7 +648,7 @@ test('method2 works', () => {})
 test('method3 works', () => {})
 ```
 
-Furthermore, all tests for an Obojobo file should be contained within a single test file named `[filename].test.js`, and wrapped in a describe that is labeled with the name of the module. This file should be located in a directory that matches that original, inside of the __test__ folder. For example,
+Furthermore, all tests for an Obojobo file should be contained within a single test file named `[filename].test.js`, and wrapped in a `describe` that is labeled with the name of the module. This file should be located in a directory that matches that original, inside of the __test__ folder. For example,
 
 **Don't do this:**
 
@@ -743,14 +743,14 @@ myAsyncMockedFunction.mockResolvedValueOnce('mockedValue')
 
 ## Linting
 
-Style linting is provided by [stylelint](https://github.com/stylelint/stylelint). Install [a plugin for your code editor of choice](https://github.com/stylelint/stylelint/blob/master/docs/user-guide/complementary-tools.md#editor-plugins) to view the linting rules in your editor. Lint rules are not enforced (currently) but should be followed to the best of your ability. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
+Style linting is provided by [stylelint](https://github.com/stylelint/stylelint). Install [a plugin for your code editor of choice](https://github.com/stylelint/stylelint/blob/master/docs/user-guide/complementary-tools.md#editor-plugins) to view the linting rules in your editor. Linting rules are enforced and your code must past the linter to be merged in. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
 
 ## Class naming conventions
 
 * kebab-case is required for all selectors
 * `is-*` - `is` indicates a style which is applied programmatically via javascript.
   * Boolean properties: Programmatic classes for boolean properties (for example `is-correct` or `is-enabled`) must include a matching `is-not` rule and either the `is-` or `is-not` rule must always be applied. For example, if a component may add an `is-correct` class to an element then it must add an `is-not-correct` class in cases where the `is-correct` class is not added.
-  * Non-boolean properties: Programmatic classes for properties that are non-boolean (for example, a `mode` property which may be `"practice"` or `"assessment"`) should always be applied and should use the syntax `is-mode-*` (or `is-type-*` or some other similar identifier). In this example these would be `is-mode-practice` or `is-mode-assessment`.
+  * Non-boolean properties: Programmatic classes for properties that are non-boolean (for example, a `mode` property which may be `"practice"` or `"assessment"`) should always be applied and should use the syntax `is-mode-*` (or `is-type-*` or some other similar identifier). In this example, these would be `is-mode-practice` or `is-mode-assessment`.
 
 ## Units
 
@@ -762,7 +762,7 @@ Whenever possible use `em` units. `px` units are not allowed except for minor `t
 
 1. Components must use a namespace that is unique and mirrors the namespace of the React component. Some examples include `obojobo-draft--viewer--components--dialog` (for ObojoboDraft.Viewer.components.Dialog) and `obojobo-draft--chunks--question` (for ObojoboDraft.Chunks.Question).
 2. Rules should be nested inside a class selector for a component.
-3. Whenever possible use the > child selector. The use of child selectors makes refactoring more difficult but the trade off is that styles do not bleed through nested components. Since Obojobo documents are collections of reusable nested components it is critical that the styles of components do not modify any children components and child selectors accomplish this. [More info](http://rscss.io/elements.html). An example:
+3. Whenever possible use the > child selector. The use of child selectors makes refactoring more difficult but the tradeoff is that styles do not bleed through nested components. Since Obojobo documents are collections of reusable nested components it is critical that the styles of components do not modify any children components and child selectors accomplish this. [More info](http://rscss.io/elements.html). An example:
 
 **Don't do this:**
 
