@@ -490,6 +490,21 @@ let largestAttemptScore = getAttemptsScoreSummary(attempts).largest
 
 These name changes add clarity to what the function does and expects. The comment isn't critical but does add some context to the intention that we are returning a "default summary".
 
+## No "Yoda Conditions"
+
+A cute term for a conditional statement where the terms are in reverse logical order.
+
+Example: **Don't do this**:
+
+```javascript
+if(1 <= nodes.size) { ... }
+```
+Instead, **Do this**:
+
+```javascript
+if(node.size >= 1) { ... }
+```
+
 ## DRY - Don't repeat yourself
 
 Duplicate code will bite you (or another developer) as it would be easy to forget or miss that a piece of code you are updating has a counterpart that also needs updating. Duplicate code should be moved into its own function or the code should be reorganized so that duplicate code is no longer needed.
