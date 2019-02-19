@@ -213,7 +213,7 @@ switch(score) {
 }
 ```
 
-Finally, if/else statements should be reduced to their simplest form. For example, this
+If/else statements should be reduced to their simplest form. For example, this
 
 ```javascript
 if(a && b) {
@@ -251,6 +251,23 @@ if(a && b && c) {
 } else if(b) {
   // 3
 }
+```
+
+If you are returning a value in the example above, an even better version would be
+
+
+```javascript
+if(!b) return
+
+if (a && c) {
+	return 1
+}
+
+if (a && d) {
+	return 2
+}
+
+return 3
 ```
 
 ## If/else logic & early returns
