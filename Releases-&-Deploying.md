@@ -10,6 +10,7 @@
 # Pre-Release Checklist
 
 * The latest dev branch is happy (All tests pass, 100% coverage, no linter errors)
+* Heroku Deploy has been tested
 * Obojobo-Docs has a related pull request to update docs for the latest version
 * Latest dev branch has been tested on QA (especially testing data migrations from a previous version)
 * Completed release notes for the latest version exist in draft form and are ready to be published
@@ -32,6 +33,8 @@ To update the version and create tags for all the pages run:
 
 * Tag the merge commit with the version number: `git tag -s v0.0.0-rc0 -m "Release version v0.0.0-rc0"`
 * Push the tag: `git push upstream v0.0.0-rc0`
+* Merge the target dev branch PR, updating `master`
+* Merge in the dev branch on Obojobo-Docs into master to update the documentation
 * UCF: Deploy the release on production
 
 > Replace `v0.0.0-rc0` with the correct version number!
@@ -44,12 +47,10 @@ Follow the same procedure outlined in **Release Candiate > Tagging** as above, e
 
 ## Deploy
 
-* Merge the target dev branch PR, updating `master`
 * Tag the merge commit with the version number: `git tag -s v0.0.0 -m "Release version v0.0.0"`
 * Push the tag: `git push upstream v0.0.0`
 * Create a new release on GitHub for the new tag
 * Publish the release notes on GitHub
-* Merge in the dev branch on Obojobo-Docs into master to update the documentation
 * UCF: Deploy the release on production
 
 > Replace `v0.0.0` with the correct version number!
