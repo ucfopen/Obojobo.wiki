@@ -49,6 +49,7 @@ Follow the same procedure outlined in **Release Candiate > Tagging** as above, e
 * Push the tag: `git push upstream v0.0.0`
 * Create a new release on GitHub for the new tag
 * Publish the release notes on GitHub
+* Merge in the dev branch on Obojobo-Docs into master to update the documentation
 * UCF: Deploy the release on production
 
 > Replace `v0.0.0` with the correct version number!
