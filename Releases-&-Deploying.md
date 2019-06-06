@@ -2,9 +2,9 @@
 
 * In general releases are developed on a two-month schedule organized in four 2-week sprints (although this can change depending on many factors).
 * Releases are versioned using the [semver](https://semver.org/) convention.
-* Each release is also given a dev branch with a release number and a code-name. Code-names are taken from rocks and gemstones (because rocks rock)! For example, at time of writing our last major release was `4.0.0`, named "Snowflake Obsidan".
-* When ready to publish a release we'll create a release candiate, for example `4.0.0-rc1`, and push that to UCF's production servers.
-* If an issue or bug is discovered we'll work on fixes and produce a new release canidate (i.e. `4.0.0-rc2`, `4.0.0-rc3` and so on).
+* Each release is also given a dev branch with a release number and a code-name. Code-names are taken from rocks and gemstones (because rocks rock)! For example, at time of writing our last major release was `4.0.0`, named "Snowflake Obsidian".
+* When ready to publish a release we'll create a release candidate, for example `4.0.0-rc1`, and push that to UCF's production servers.
+* If an issue or bug is discovered we'll work on fixes and produce a new release candidate (i.e. `4.0.0-rc2`, `4.0.0-rc3` and so on).
 * After a trial period to ensure there are no issues/bugs we missed, we'll publish the final release (i.e. `4.0.0`) and update the master branch.
 
 # Pre-Release Checklist
@@ -14,11 +14,11 @@
 * Latest dev branch has been tested on QA (especially testing data migrations from a previous version)
 * Completed release notes for the latest version exist in draft form and are ready to be published
 
-# Release Candiate
+# Release Candidate
 
 ## Tagging
 
-Obojobo is a monorepo and all packages are versioned according to [semver](https://semver.org/) rules. All packages share the same version number which loses some fidelity but simplfies updates.
+Obojobo is a monorepo and all packages are versioned according to [semver](https://semver.org/) rules. All packages share the same version number which loses some fidelity but simplifies updates.
 
 To update the version and create tags for all the pages run:
 
