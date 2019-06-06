@@ -1,2 +1,0 @@
-* Add release version to docs: https://github.com/ucfopen/Obojobo-Docs
-* Update documentation link in sample XML to newest release: https://github.com/ucfopen/Obojobo/blob/master/packages/obojobo-document-engine/documents/empty.xml#L4
