@@ -815,3 +815,23 @@ Whenever possible use `em` units. `px` units are not allowed except for minor `t
   }
 }
 ```
+
+# SQL
+
+## Syntax
+
+Write SQL with uppercase letters with every major token on a new line.
+
+**Don't do this:**
+
+```sql
+select * from users where id = '6'
+```
+
+**Do this:**
+
+```css
+SELECT *
+FROM users
+WHERE id = '6'
+```
