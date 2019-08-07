@@ -830,7 +830,7 @@ select * from users where id = '6'
 
 **Do this:**
 
-```css
+```sql
 SELECT *
 FROM users
 WHERE id = '6'
