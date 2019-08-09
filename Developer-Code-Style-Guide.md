@@ -802,7 +802,7 @@ myAsyncMockedFunction.mockResolvedValueOnce('mockedValue')
 
 Style linting is provided by [stylelint](https://github.com/stylelint/stylelint). Install [a plugin for your code editor of choice](https://github.com/stylelint/stylelint/blob/master/docs/user-guide/complementary-tools.md#editor-plugins) to view the linting rules in your editor. Linting rules are enforced and your code must past the linter to be merged in. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
 
-In some cases you may need to ignore the linter (typically in tests) - you can do this in eslint in a few ways:
+In some cases you may need to ignore the linter - you can do this in stylelint in a few ways:
 
 **Do this:**
 
