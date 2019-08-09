@@ -6,7 +6,7 @@ Linting is provided by [eslint](https://eslint.org/). [Install a plugin for your
 
 In some cases you may need to ignore the linter - you can do this in eslint in a few ways:
 
-** Do this: **
+**Do this:**
 
 ```javascript
 // eslint-disable-next-line no-console
@@ -19,7 +19,7 @@ or
 NavUtil.getFirst.mockReturnValueOnce(undefined) //eslint-disable-line
 ```
 
-** Don't do this: **
+**Don't do this:**
 
 ```javascript
 (Beginning of file)
