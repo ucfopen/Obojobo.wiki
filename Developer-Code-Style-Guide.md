@@ -13,7 +13,7 @@ In some cases you may need to ignore the linter (typically in tests) - you can d
 expect(console.error).not.toHaveBeenCalled()
 ```
 
-or
+**Or, do this:**
 
 ```javascript
 getFirst.mockReturnValue(undefined) //eslint-disable-line no-undefined
