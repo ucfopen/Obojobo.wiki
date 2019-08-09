@@ -22,7 +22,7 @@ getFirst.mockReturnValue(undefined) //eslint-disable-line no-undefined
 **Don't do this:**
 
 ```javascript
-(Beginning of file)
+// (Beginning of file)
 /* eslint-disable no-undefined */
 ...
 ```
@@ -801,6 +801,29 @@ myAsyncMockedFunction.mockResolvedValueOnce('mockedValue')
 ## Linting
 
 Style linting is provided by [stylelint](https://github.com/stylelint/stylelint). Install [a plugin for your code editor of choice](https://github.com/stylelint/stylelint/blob/master/docs/user-guide/complementary-tools.md#editor-plugins) to view the linting rules in your editor. Linting rules are enforced and your code must past the linter to be merged in. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
+
+In some cases you may need to ignore the linter (typically in tests) - you can do this in eslint in a few ways:
+
+**Do this:**
+
+```scss
+// stylelint-disable-next-line unit-blacklist
+border: 1px solid #b3b3b3;
+```
+
+**Or, do this:**
+
+```scss
+max-width: calc(100% - 10px); //stylelint-disable-line unit-blacklist
+```
+
+**Don't do this:**
+
+```scss
+/* (Beginning of file) */
+/* stylelint-disable unit-blacklist */
+...
+```
 
 ## Class naming conventions
 
