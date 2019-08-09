@@ -806,20 +806,20 @@ In some cases you may need to ignore the linter (typically in tests) - you can d
 
 **Do this:**
 
-```scss
+```css
 // stylelint-disable-next-line unit-blacklist
 border: 1px solid #b3b3b3;
 ```
 
 **Or, do this:**
 
-```scss
+```css
 max-width: calc(100% - 10px); //stylelint-disable-line unit-blacklist
 ```
 
 **Don't do this:**
 
-```scss
+```css
 /* (Beginning of file) */
 /* stylelint-disable unit-blacklist */
 ...
