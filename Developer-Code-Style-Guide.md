@@ -16,7 +16,7 @@ expect(console.error).not.toHaveBeenCalled()
 or
 
 ```javascript
-NavUtil.getFirst.mockReturnValueOnce(undefined) //eslint-disable-line
+getFirst.mockReturnValue(undefined) //eslint-disable-line no-undefined
 ```
 
 **Don't do this:**
