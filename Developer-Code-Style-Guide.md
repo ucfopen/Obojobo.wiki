@@ -4,6 +4,31 @@
 
 Linting is provided by [eslint](https://eslint.org/). [Install a plugin for your editor of choice](https://eslint.org/docs/user-guide/integrations) to view the linting errors. Linting rules are enforced and your code must past the linter to be merged in. Feel free to discuss lint rules you encounter that seem incorrect or faulty - the rules may evolve over time.
 
+In some cases you may need to ignore the linter - you can do this in eslint in a few ways:
+
+** Do this: **
+
+```javascript
+// eslint-disable-next-line no-console
+expect(console.error).not.toHaveBeenCalled()
+```
+
+or
+
+```javascript
+NavUtil.getFirst.mockReturnValueOnce(undefined) //eslint-disable-line
+```
+
+** Don't do this: **
+
+```javascript
+(Beginning of file)
+/* eslint-disable no-undefined */
+...
+```
+
+> In general using in-line eslint comments are recommended. However you can use the global file-level disable in tests if using in-line comments would result in an excessive amount of comments!
+
 ## Function naming conventions
 
 For functions that return values consider using one of the following:
