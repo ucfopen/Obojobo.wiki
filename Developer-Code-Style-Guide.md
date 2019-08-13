@@ -825,6 +825,36 @@ max-width: calc(100% - 10px); //stylelint-disable-line unit-blacklist
 ...
 ```
 
+## Selectors
+
+Classes are always preferred over ids since ids are "global".
+
+**Do this:**
+
+```jsx
+<div className="equation-container">
+```
+
+**Don't do this:**
+
+```jsx
+<div id="equation-container">
+```
+
+If you must use an id it should be uniquely named in order to minimize the potential to have two or more elements on the page with the same id.
+
+**Do this:**
+
+```jsx
+<div id="obojobo-draft--my-components--dialog">
+```
+
+**Don't do this:**
+
+```jsx
+<div id="dialog">
+```
+
 ## Class naming conventions
 
 * kebab-case is required for all selectors
