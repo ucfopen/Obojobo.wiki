@@ -28,10 +28,8 @@ Obojobo is a monorepo and all packages are versioned according to [semver](https
 To update the version and create tags for all the pages run:
 
 ```
-./node_modules/.bin/lerna version v0.0.0-rc0 --no-push --sign-git-commit --sign-git-tag --no-commit-hooks --force-publish
+yarn release:tag
 ```
-
-> Replace `v0.0.0-rc0` with the correct version number!
 
 ## Deploy
 
