@@ -15,6 +15,10 @@
 * Latest dev branch has been tested on QA (especially testing data migrations from a previous version)
 * Completed release notes for the latest version exist in draft form and are ready to be published
 
+# Release Notes
+
+You can use `hub pr list --base dev/8-onyx --state closed --format "- [#%I](%U) - %t%n"` as a quick way to generated a list of completed PRs for a release.
+
 # Release Candidate
 
 ## Tagging
