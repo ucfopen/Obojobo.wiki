@@ -19,6 +19,8 @@
 
 You can use `hub pr list --base dev/8-onyx --state closed --format "- [#%I](%U) - %t%n"` as a quick way to generated a list of completed PRs for a release.
 
+Counting the lines of code requires a clean git working tree (including untracked files).  To skip checking out a new copy,  **-WARNING this will delete unsaved changes-**, use `git clean -xdf` to remove all the files that shouldn't be counted.
+ 
 # Release Candidate
 
 ## Tagging
