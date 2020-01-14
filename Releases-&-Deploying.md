@@ -21,6 +21,8 @@ You can use `hub pr list --base dev/8-onyx --state closed --format "- [#%I](%U) 
 
 Counting the lines of code requires a clean git working tree (including untracked files).  To skip checking out a new copy,  **-WARNING this will delete unsaved changes-**, use `git clean -xdf` to remove all the files that shouldn't be counted.
  
+Building a list of contributors: git log --pretty=format:"%an" <first-commit>..<last-commit> | sort | uniq 
+
 # Release Candidate
 
 ## Tagging
