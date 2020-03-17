@@ -17,7 +17,6 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Cubic Zirconia (Brandon)
 * Swarovski (Brandon)
 * Emerald (Brandon)
-* Malachite (Brandon)
 
 # Used Names
 
