@@ -1,5 +1,7 @@
 Obojobo releases are named after rocks, minerals and gem stones. Place ideas here for future names.
 
+# Names ready to use
+
 * Connemara Marble (Ian)
 * Topaz (Elli)
 * Bismuth (Elli)
@@ -16,3 +18,13 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Swarovski (Brandon)
 * Emerald (Brandon)
 * Malachite (Brandon)
+
+# Used Names
+
+1. Amethyst (dev/4)
+2. Snowflake Obsidian (dev/5)
+3. Malachite (dev 5b)
+4. Lapis Lazuli (dev/6)
+5. Cornelian (dev/7)
+6. Onyx (dev/8)
+7. Buffalo Turquoise (dev/9)
