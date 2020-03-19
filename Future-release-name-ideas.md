@@ -22,8 +22,9 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 
 1. Amethyst (dev/4)
 2. Snowflake Obsidian (dev/5)
-3. Malachite (dev 5b)
+3. Malachite (dev/5b)
 4. Lapis Lazuli (dev/6)
 5. Cornelian (dev/7)
 6. Onyx (dev/8)
 7. Buffalo Turquoise (dev/9)
+8. Emerald (dev/10)
