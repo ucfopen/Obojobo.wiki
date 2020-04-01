@@ -29,5 +29,5 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 7. Buffalo Turquoise (dev/9)
 8. Emerald (dev/10)
 9. Topaz (dev/11)
-10. TBA (dev/12)
+10. Ammolite (dev/12)
 11. Ulexite (dev/13)
