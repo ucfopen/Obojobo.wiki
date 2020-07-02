@@ -20,6 +20,7 @@ You're going to need Node and Yarn.  We highly suggest using [nvm](https://githu
 
 ## Tips
 
-* always remember to run yarn install when switching branches or merging in upstream changes
+* Always remember to run yarn install when switching branches or merging in upstream changes
 * If jest starts to report a **TON** of errors that look like it all of a sudden doesn't understand `import`, delete node_modules and run yarn 
  install. If it persists, try to Stash your changes and clean up untracked files with `git clean -dxn` (remove `n` to actually delete).  If it still persists, delete all contents of the packages directory and use git reset or git checkout to get them back.
+* You may wish to look into some [self-signed localhost cert warning workarounds](https://stackoverflow.com/questions/7580508/getting-chrome-to-accept-self-signed-localhost-certificate)
