@@ -11,7 +11,7 @@ You're going to need Node and Yarn.  We highly suggest using [nvm](https://githu
 1. Install [nvm](https://github.com/nvm-sh/nvm) using [homebrew](https://brew.sh/) (highly suggest not installing node or yarn directly via homebrew)
 2. Install the version of node used by obojobo (check `engines` directive in [package.json](https://github.com/ucfopen/Obojobo/blob/master/package.json))
 3. Install [yarn](https://classic.yarnpkg.com/en/) using npm `npm install -g yarn`
-4. Install [Docker for Mac](https://www.docker.com/get-started) (to run a [PostgreSQL](https://www.postgresql.org/) [container](https://hub.docker.com/_/postgres))
+4. Install [Docker for Mac](https://www.docker.com/get-started) (to run a [PostgreSQL](https://www.postgresql.org/) [container](https://hub.docker.com/_/postgres) in step 7)
 5. [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) obojobo on github and clone to your machine using git
 6. Run `yarn install` (or just yarn) to install all the dependencies
 7. Run `yarn db:rebuild` to create your PostgreSQL container and run db migrations
