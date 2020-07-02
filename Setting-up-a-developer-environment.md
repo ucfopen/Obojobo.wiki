@@ -10,3 +10,8 @@ Internally we:
 2. Install the version of node used by obojobo (check `engines` directive in package.json)
 3. Install yarn using npm `npm install -g yarn`
 4. Install Docker for Mac (to run a PostgreSQL container)
+5. Fork and clone obojobo
+6. Run `yarn install` (or just yarn) to install all the dependencies
+7. Run `yarn db:rebuild` to create your PostgreSQL container and run db migrations
+8. Run `yarn dev` to start a development server! (watch console output for the address to open in your browser)
+9. Visit `https://<yourlocalhost>:<port>/dev` to find the developer dashboard
