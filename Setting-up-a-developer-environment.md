@@ -33,7 +33,7 @@ Obojobo is a mono-repo.  This means many [npm packages](https://www.npmjs.com/~t
 
 ### Technologies
 
-React is used everywhere. The visual editor is built using Slate.js.  The code editor is Codemirror.  The viewer uses Backbone (though our use is limited and phasing out). The base server uses Express and EJS.  The library (dashboard, module pages, etc) are an express module that uses a hybrid technique of client and Server Side React.
+React is used everywhere. The visual editor is built using Slate.js.  The code editor is Codemirror.  The viewer uses Backbone (though our use is limited and phasing out). The base server uses Express and EJS.  The library (dashboard, module pages, etc) are an express module that uses a hybrid technique of client and Server Side React and Redux. 
 
 ### Users and Permissions
 
