@@ -1,0 +1,11 @@
+Obojobo uses javascript on both the client and server.  The upside is this streamlines things a little (same testing framework, same language, same tooling for frontend and backend).
+
+The UCF team behind Obojobo exclusively develops on MacOS, so we suggest doing the same yourself.  It is possible to use other platforms, but we haven't smoothed out any bumps for them (we welcome any PR's that address issues developing on other platforms, but don't currently plan on seeking them out so we can focus on features).
+
+You're going to need node and yarn.  We highly suggest using nvm to manage node versions, as we keep supported node versions pretty narrow, and update to newer versions fairly often.  You may find yourself having to switch node versions between branches.  NVM is perfect for this (as are these types of tools for all languages, if you have any experience with rvm or pyenv, you already understand how these work).
+
+Internally we:
+
+1. Install nvm using homebrew (we avoid installing node or yarn via homebrew)
+2. Install the version of node used by obojobo (check `engines` directive in package.json)
+3. Install yarn using npm `npm install -g yarn`
