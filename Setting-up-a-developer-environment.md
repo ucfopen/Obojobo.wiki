@@ -9,3 +9,4 @@ Internally we:
 1. Install nvm using homebrew (we avoid installing node or yarn via homebrew)
 2. Install the version of node used by obojobo (check `engines` directive in package.json)
 3. Install yarn using npm `npm install -g yarn`
+4. Install Docker for Mac (to run a PostgreSQL container)
