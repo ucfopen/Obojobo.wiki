@@ -4,7 +4,7 @@ Obojobo uses javascript on both the client and server.  The upside is this strea
 
 The UCF team behind Obojobo exclusively develops on MacOS, so we can only suggest doing the same yourself.  It is possible to use other platforms, but we haven't smoothed out any of the bumps. Though, we welcome any PR's that address issues developing on other platforms.
 
-You're going to need Node and Yarn.  We highly suggest using [nvm](https://github.com/nvm-sh/nvm) to manage node versions, as we keep supported node versions pretty narrow, and update to newer versions regularly.  You may find yourself having to switch node versions between branches.  NVM is perfect for this (as are these types of tools for all languages, if you have any experience with rvm or pyenv, you already understand how these work).
+You're going to need Node and Yarn.  We highly suggest using [nvm](https://github.com/nvm-sh/nvm) to manage node versions, as we keep supported node versions pretty narrow, and update to newer versions regularly.  You may find yourself having to switch node versions between branches.
 
 ## Suggested Setup Steps
 
