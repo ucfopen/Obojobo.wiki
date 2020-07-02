@@ -35,6 +35,6 @@ Obojobo is a mono-repo.  This means many [npm packages](https://www.npmjs.com/~t
 
 React is used everywhere. The visual editor is built using Slate.js.  The code editor is Codemirror.  The viewer uses Backbone (though our use is limited and phasing out). The base server uses Express and EJS.  The library (dashboard, module pages, etc) are an express module that uses a hybrid technique of client and Server Side React.
 
-## Users and Permissions
+### Users and Permissions
 
 Authentication is entirely handled via LTI.  There is no way to log in directly (though our dev dashboard simulates LTI launches for convenience).  This means the LMS is responsible for your users and permissions.  Permissions are assigned at LTI launch events, which means the user's role in the course is their role in Obojobo.  That does mean that your role can fluctuate if you launch from a course where you're an instructor then from one where you're a student.
