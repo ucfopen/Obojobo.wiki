@@ -60,3 +60,13 @@ Follow the same procedure outlined in **Release Candiate > Tagging** as above, e
 * UCF: Deploy the release on production
 
 > Replace `v0.0.0` with the correct version number!
+
+
+# Get the word out
+
+* Github Release notes published
+* post on twitter obojobo account @Obojobo
+* Retweet from @UCFDigitalLearn
+* basecamp mailing list
+* send message to UCF Instructional Designers (ID-LST Processes Team)
+* Post in UCFOpen Slack Obojobo Channel
