@@ -15,13 +15,13 @@ Obojobo module registration.  This is the first step in how obojobo finds code i
 Viewer and Editor. Translates both directions between Obojobo JSON and OboModel/Backbone.
 
 ### 📁 converter.js
-Editor only. Translates both directions between Obojobo JSON and Slate JSON.
+Editor only. Translates both directions between Obojobo JSON and Slate JSON. File name is just a convention, referenced from editor-registration.js
 
 ### 📁 editor-registration.js
-Editor only. Registers all the chunk parts needed for the editor. 
+Editor only. Registers all the chunk parts needed for the editor. Not able to be renamed, but will be in the future using index.js.
 
 ### 📁 viewer.js
-viewer version of editor-registration (needs a rename)
+viewer version of editor-registration (needs a rename) Not able to be renamed, but will be in the future using index.js.
 
 ### 📁 empty-node.json
-Editor only. An empty node in slate JSON format.  Used for spawning new instances of this in the editor.
+Editor only. An empty node in slate JSON format.  Used for spawning new instances of this in the editor. File name is just a convention.
