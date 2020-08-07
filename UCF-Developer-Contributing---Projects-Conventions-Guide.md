@@ -20,6 +20,7 @@
 * Releases are held in two week sprints:
 
 | Day |   | Task |
+| --- | --- | --- |
 | 1 | Monday | Push previous release to prod, begin next release |
 | 2 | Tuesday | |
 | 3 | Wednesday | Cohort meeting 1 – How is it going? |
