@@ -4,6 +4,12 @@
 * Milestones: If you know the release milestone it should be under, use that. If it's a wishlist "someday" type of feature assign the "On Hold - Future Release Issues" milestone. Otherwise leave it blank and the project managers will assign it as desired.
 * Project: Leave blank
 
+# Working on issues
+
+* Only work on issues in the upcoming release milestone. 
+* Exception: If the upcoming release milestone has no unassigned issues you can work on features in the next release milestone.
+* After working on an issue you must submit one PR review on an issue that doesn't have two approved reviews yet (unless none exist).
+
 # Creating pull requests
 
 * Pull requests should be created from your fork.
@@ -14,6 +20,11 @@
 # Re-requesting reviews
 
 * If you've addressed a PR review and are ready for a re-review, hit the rotating circle icon next to the obojobo-next-devs user in the Reviewers column.
+
+# Merging in PRs
+
+* Pull requests typically will only be merged in if all tests pass and they have two approved reviews. 
+* Exceptions apply for hot fixes or critical issues.
 
 # Releases
 
