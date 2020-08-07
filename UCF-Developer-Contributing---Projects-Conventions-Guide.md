@@ -8,6 +8,7 @@
 
 * Only work on issues in the upcoming release milestone. 
 * Exception: If the upcoming release milestone has no unassigned issues you can work on features in the next release milestone.
+* Make sure to assign yourself to the issue that you're working on. If you abandon the issue remove yourself as the assignee.
 * After working on an issue you must submit one PR review on an issue that doesn't have two approved reviews yet (unless none exist).
 
 # Creating pull requests
