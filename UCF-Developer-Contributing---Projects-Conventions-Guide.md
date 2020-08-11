@@ -33,6 +33,7 @@
 
 | Day |   | Task |
 | --- | --- | --- |
+| Week 1 - Dev & Review |
 | 1 | Monday | Push previous release to prod, begin next release |
 | 2 | Tuesday | |
 | 3 | Wednesday | Cohort meeting 1 – How is it going? |
@@ -43,3 +44,8 @@
 | 8 | Wednesday | Cohort meeting 2 – What do we need to drop?, last minute issues, concerns, etc |
 | 9 | Thursday | Bug Safari, cut features as needed |
 | 10 | Friday | Package up release, create release notes, organize next release |
+| 11 | Monday | |
+| 12 | Tuesday | |
+| 13 | Wednesday | Cohort meeting 2 – What do we need to drop?, last minute issues, concerns, etc |
+| 14 | Thursday | Bug Safari, cut features as needed |
+| 15 | Friday | Package up release, create release notes, organize next release |
