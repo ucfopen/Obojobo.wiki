@@ -39,8 +39,8 @@
 | 3 | Wednesday | Cohort meeting 1 – How is it going? |
 | 4 | Thursday | |
 | 5 | Friday | |
-| 6 | Monday | |
 | Week 2 - Dev & Review |
+| 6 | Monday | |
 | 7 | Tuesday | |
 | 8 | Wednesday | Cohort meeting 2 – How is it going? |
 | 10 | Friday | Package up release, create release notes, organize next release |
