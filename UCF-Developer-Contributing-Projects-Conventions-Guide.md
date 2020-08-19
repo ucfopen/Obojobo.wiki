@@ -40,12 +40,13 @@
 | 4 | Thursday | |
 | 5 | Friday | |
 | 6 | Monday | |
+| Week 2 - Dev & Review |
 | 7 | Tuesday | |
-| 8 | Wednesday | Cohort meeting 2 – What do we need to drop?, last minute issues, concerns, etc |
-| 9 | Thursday | Bug Safari, cut features as needed |
+| 8 | Wednesday | Cohort meeting 2 – How is it going? |
 | 10 | Friday | Package up release, create release notes, organize next release |
-| 11 | Monday | |
+| Week 3 - Testing, Release, Cleanup Week |
+| 11 | Monday | Push to QA, Recover any stale issues, file new issues into milestones |
 | 12 | Tuesday | |
-| 13 | Wednesday | Cohort meeting 2 – What do we need to drop?, last minute issues, concerns, etc |
-| 14 | Thursday | Bug Safari, cut features as needed |
+| 13 | Wednesday | Bug Safari? Cohort meeting 3 – What do we need to drop?, last minute issues, concerns, etc. Add docs. |
+| 14 | Thursday | Bug Safari, cut features as needed. Add docs. |
 | 15 | Friday | Package up release, create release notes, organize next release |
