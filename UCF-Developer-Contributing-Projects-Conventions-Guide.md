@@ -43,6 +43,7 @@
 | 6 | Monday | |
 | 7 | Tuesday | |
 | 8 | Wednesday | Cohort meeting 2 – How is it going? |
+| 9 | Thursday | |
 | 10 | Friday | Package up release, create release notes, organize next release |
 | Week 3 - Testing, Release, Cleanup Week |
 | 11 | Monday | Push to QA, Recover any stale issues, file new issues into milestones |
