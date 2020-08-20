@@ -12,3 +12,4 @@
 
 ## Tools
 * [Web Captioner](https://webcaptioner.com/) - Pure browser speech to text tool
+* https://web.hypothes.is/ - annotation tools
