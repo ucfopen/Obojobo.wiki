@@ -6,5 +6,9 @@
 * [EdX](https://github.com/edx/edx-platform) - Open Source LMS
 * [Jupyter Notebooks](https://jupyter.org/) - An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text
 
+
+## Document & UI examples
+* https://whydoweinterface.com/future/ - Built with readymag.com, check out the intro - mouse over previews, document flow, various widgets
+
 ## Tools
 * [Web Captioner](https://webcaptioner.com/) - Pure browser speech to text tool
