@@ -8,7 +8,7 @@
 
 
 ## Document & UI examples
-* https://whydoweinterface.com/future/ - Built with readymag.com, check out the intro - mouse over previews, document flow, various widgets
+* https://whydoweinterface.com - Built with readymag.com, check out the intro - mouse over previews, document flow, various widgets
 
 ## Tools
 * [Web Captioner](https://webcaptioner.com/) - Pure browser speech to text tool
