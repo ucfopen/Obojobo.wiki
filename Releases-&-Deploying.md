@@ -23,6 +23,8 @@ Counting the lines of code requires a clean git working tree (including untracke
  
 Building a list of contributors: move to `git log --pretty=format:"%an" master..<branch_name> | sort | uniq `
 
+To generate the code statistics, brew install cloc and make sure the git repository is squeaky clean with `git clean -dfx`.  Then run `cloc ./ --hide-rate --by-percent cmb --read-lang-def=cloc-type-definitions.txt`
+
 # Release Candidate
 
 ## Tagging
