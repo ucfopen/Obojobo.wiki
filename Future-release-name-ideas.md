@@ -33,3 +33,5 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 9. Topaz (dev/11)
 10. Ammolite (dev/12)
 11. Ulexite (dev/13)
+12. Garnet (dev/14)
+13. Magnetite (dev/15)
