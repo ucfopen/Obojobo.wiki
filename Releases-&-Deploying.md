@@ -1,7 +1,7 @@
 # About
 
-* In general releases are developed on a two-month schedule organized in four 2-week sprints (although this can change depending on many factors).
-* Releases are versioned using the [semver](https://semver.org/) convention.
+* In general releases are developed on a 3-week sprint cycle.
+* Releases are versioned using the [semver](https://semver.org/) convention (Database migrations will always result in a major version bump - i.e. v10.1.0 to v11.0.0).
 * Each release is also given a dev branch with a release number and a code-name. Code-names are taken from rocks and gemstones (because rocks rock)! For example, at time of writing our last major release was `4.0.0`, named "Snowflake Obsidian".
 * When ready to publish a release we'll create a release candidate, for example `4.0.0-rc1`, and push that to UCF's production servers.
 * If an issue or bug is discovered we'll work on fixes and produce a new release candidate (i.e. `4.0.0-rc2`, `4.0.0-rc3` and so on).
