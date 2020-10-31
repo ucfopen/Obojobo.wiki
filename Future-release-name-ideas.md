@@ -3,6 +3,11 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 # Names ready to use
 
 * Connemara Marble (Ian)
+* Fire Agate (Ian)
+* Titanium Quartz (Ian)
+* Watermelon Tourmaline (Ian)
+* Labradorite (Ian)
+* Wulfenite (Ian)
 * Topaz (Elli)
 * Bismuth (Elli)
 * Agate (Elli)
@@ -15,7 +20,6 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Hematite (Elli)
 * Beryl (Elli)
 * Cubic Zirconia (Brandon)
-* Swarovski (Brandon)
 * Zoisite (Brandon)
 * Brookite (Jacob)
 * Magnetite (Jacob)
