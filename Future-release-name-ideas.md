@@ -2,6 +2,7 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 
 # Names ready to use
 
+* Jadeite (Jacob B)
 * Fire Agate (Ian)
 * Titanium Quartz (Ian)
 * Watermelon Tourmaline (Ian)
