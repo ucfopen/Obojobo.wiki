@@ -2,7 +2,7 @@
 
 If you're familiar with Obojobo Classic this guide can help you figure out how to translate how Obojobo Classic works to similar features in Obojobo Next.
 
-**As an instructor how do I access Obojobo to create modules?**
+## As an instructor how do I access Obojobo to create modules?
 
 In Obojobo Classic you can log in directly to the "Repository" at http://obojobo.ucf.edu/repository.
 
