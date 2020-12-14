@@ -1,4 +1,4 @@
-# Obojobo Classic to Obojobo Next migration guide
+> Before you read this guide, check out [this page for more information on the transition from Obojobo Classic to Obojobo Next](https://github.com/ucfopen/Obojobo/wiki/Obojobo-Classic-To-Obojobo-Next-Transition)
 
 If you're familiar with Obojobo Classic this guide can help you figure out how to translate how Obojobo Classic works to similar features in Obojobo Next.
 
