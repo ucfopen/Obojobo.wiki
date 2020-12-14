@@ -10,7 +10,7 @@ UCF’s Obojobo has served our campus community for 15 years; the time has come 
  
 For help with Obojobo (either Obojobo Classic or Obojobo Next), please contact Webcourses@UCF Support at webcourses@ucf.edu. 
 
-NOTE: UCF Libraries will be sending communications related to the ObojoboInformation Literacy modules in the next few weeks. Please keep an eye for the announcement(s).
+NOTE: UCF Libraries will be sending communications related to the Obojobo/Information Literacy modules in the next few weeks. Please keep an eye for the announcement(s).
  
 ## Farewell Flash!
  
