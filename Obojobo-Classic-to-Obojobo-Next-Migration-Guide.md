@@ -4,9 +4,9 @@ If you're familiar with Obojobo Classic this guide can help you figure out how t
 
 ## As an instructor how do I access Obojobo to create modules?
 
-In Obojobo Classic you can log in directly to the "Repository" at http://obojobo.ucf.edu/repository.
+**Classic:** In Obojobo Classic you can log in directly to the "Repository" at http://obojobo.ucf.edu/repository.
 
-For Obojobo Next you'll instead access your "Dashboard" via Webcourses, but first you'll need to add the navigation item to your course sidebar.
+**Next:** For Obojobo Next you'll instead access your "Dashboard" via Webcourses, but first you'll need to add the navigation item to your course sidebar.
 
 1. Go into the settings page for your course, then click on the Navigation tab.
 1. Find "Obojobo Next" in the list at the bottom (the items hidden from students) and drag it up to where you want in the list at the top.
@@ -14,17 +14,21 @@ For Obojobo Next you'll instead access your "Dashboard" via Webcourses, but firs
 
 ## As an instructor how do I embed Obojobo in my course?
 
-In Obojobo Classic there are two ways to embed your Obojobo content. You can provide students with a link (like https://obojobo.ucf.edu/view/123xyz) or you can create an external tool assignment or module item in your Webcourses course. When creating an external tool assignment/module item you'll want to look for **"Obojobo Classic"** in the list.
+**Classic:** In Obojobo Classic there are two ways to embed your Obojobo content. You can provide students with a link (like https://obojobo.ucf.edu/view/123xyz) or you can create an external tool assignment or module item in your Webcourses course.
 
-In Obojobo Next there is no direct link to the module, instead you'll create an external tool assignment or module item in Webcourses. When creating an external tool assignment/module item you'll want to look for **"Obojobo Next"** in the list.
+> When creating a **Obojobo Classic** external tool assignment/module item make sure to select **"Obojobo Classic"** from the list instead of Obojobo Next!
+
+**Next:** In Obojobo Next there is no direct link to the module, instead you'll create an external tool assignment or module item in Webcourses.
+
+> When creating a **Obojobo Next** external tool assignment/module item make sure to select **"Obojobo Next"** from the list instead of Obojobo Classic!
 
 ## How do I update modules I've authored?
 
-If you've authored content in Obojobo Classic you may be familiar with _Learning Objects_ and _Instances_. Your modules in Obojobo Classic are referred to as Learning Objects - to use these in a course you would need to "Finalize" your modules. Once a module is finalized it's released as a new version (1.0, 2.0, 3.0, etc). From these finalized Learning Objects you would create Instances, which function as the use of your Learning Object in a course.
+**Classic:** If you've authored content in Obojobo Classic you may be familiar with _Learning Objects_ and _Instances_. Your modules in Obojobo Classic are referred to as Learning Objects - to use these in a course you would need to "Finalize" your modules. Once a module is finalized it's released as a new version (1.0, 2.0, 3.0, etc). From these finalized Learning Objects you would create Instances, which function as the use of your Learning Object in a course.
 
 To update your modules in Obojobo Classic you would need to start a new version of your Learning Object. Once completed, you can then create new instances which reference the new version of your Learning Object. If you've embedded those instances in your Webcourses course you can then replace them with the newer instance.
 
-Obojobo Next simplifies this and has slightly different terminology. In Obojobo Next you create _Modules_ ("Learning Objects" in Obojobo Classic terminology). However there is no concept of instances. Any embedded module points to the current live version of the module. That means if you need to update your module you can simply make a change and from that point forward all students will see the newer module content.
+**Next:** Obojobo Next simplifies this and has slightly different terminology. In Obojobo Next you create _Modules_ ("Learning Objects" in Obojobo Classic terminology). However there is no concept of instances. Any embedded module points to the current live version of the module. That means if you need to update your module you can simply make a change and from that point forward all students will see the newer module content.
 
 While this is much more flexible, it's worth noting that you'll want to be careful not to break existing content since students will experience any accidentally saved mistakes.
 
@@ -32,9 +36,9 @@ While this is much more flexible, it's worth noting that you'll want to be caref
 
 ## How do the modules differ between the two systems?
 
-In Obojobo Classic modules consist of four sections - Overview, Content, Practice and Assessment. Overview contains a Learning Objective and a time estimate for how long the module might take an average student to complete. Content is one or more pages that cover the learning objective - These are similar in spirit to PowerPoint slides. Next, a practice quiz which contains one or more practice questions which contain optional feedback. Each question is presented on it's own page. Finally, an assessment quiz which functions similar to the practice except there's no feedback and students do not know which questions they answered correctly or incorrectly. Students can freely move between each section but once an assessment is started they cannot jump to other sections and must complete the assessment attempt.
+**Classic:** In Obojobo Classic modules consist of four sections - Overview, Content, Practice and Assessment. Overview contains a Learning Objective and a time estimate for how long the module might take an average student to complete. Content is one or more pages that cover the learning objective - These are similar in spirit to PowerPoint slides. Next, a practice quiz which contains one or more practice questions which contain optional feedback. Each question is presented on it's own page. Finally, an assessment quiz which functions similar to the practice except there's no feedback and students do not know which questions they answered correctly or incorrectly. Students can freely move between each section but once an assessment is started they cannot jump to other sections and must complete the assessment attempt.
 
-There are a few notable changes from the module structure of Obojobo Classic to Obojobo Next:
+**Next:** There are a few notable changes from the module structure of Obojobo Classic to Obojobo Next:
 
 - Modules are no longer locked into four major sections. Instead there are content pages followed by an optional assessment section. You can mimic the Overview page of Obojobo Classic by including a Learning Objective on the first page of your module, however Obojobo Next drops the requirement to include a Learning Objective.
 - Instead of a practice section Obojobo Next allows you to add practice questions anywhere in the content. You can mimic the Practice section of Obojobo classic by creating a page at the end of your content which only contains practice questions.
@@ -45,15 +49,15 @@ There are a few notable changes from the module structure of Obojobo Classic to 
 
 ## How do I create question banks (Or, assessment quizzes with different questions on each attempt)?
 
-In Obojobo Classic you were able to create "Question Alternates". Each question in an assessment could have one or more question alternates. Then when an assessment quiz was generated one of the possible question alternates would be selected for that question.
+**Classic:** In Obojobo Classic you were able to create "Question Alternates". Each question in an assessment could have one or more question alternates. Then when an assessment quiz was generated one of the possible question alternates would be selected for that question.
 
-In Obojobo Next you instead use Question Banks. Question Banks in Obojobo have various rules for how to select questions when generating an assessment quiz. Question Banks can also include nested Question Banks, allowing you more freedom to structure how assessment quizzes are generated.
+**Next:** In Obojobo Next you instead use Question Banks. Question Banks in Obojobo have various rules for how to select questions when generating an assessment quiz. Question Banks can also include nested Question Banks, allowing you more freedom to structure how assessment quizzes are generated.
 
 ## Can students import previous scores in Obojobo Next?
 
-In Obojobo Classic if a student encountered a module they've taken in the past (and you enabled the option) students would be presented with a choice to bypass the assessment and "import" their highest previous score.
+**Classic:** In Obojobo Classic if a student encountered a module they've taken in the past (and you enabled the option) students would be presented with a choice to bypass the assessment and "import" their highest previous score.
 
-We've added the same feature into Obojobo Next. However, for both systems, it's important to note that score importing only works on modules with the same content. If a student previously took an assessment on an older version of a module then they won't be able to import their previous score.
+**Next:** We've added the same feature into Obojobo Next. However, for both systems, it's important to note that score importing only works on modules with the same content. If a student previously took an assessment on an older version of a module then they won't be able to import their previous score.
 
 ## How do I share modules in Obojobo Next?
 
@@ -63,47 +67,52 @@ Additionally you can also share your modules by downloading them and sending the
 
 ## How do I set module start / end times?
 
-If you've created instances in Obojobo Classic instead of embedding them in Webcourses then you would have been required to define a start and end time for the instance. Students then would only be able to access the instance once the start time passes, and wouldn't be able to take the assessment past the end time.
+**Classic:** If you've created instances in Obojobo Classic instead of embedding them in Webcourses then you would have been required to define a start and end time for the instance. Students then would only be able to access the instance once the start time passes, and wouldn't be able to take the assessment past the end time.
 
-Since Obojobo Next is only accessible to students through Webcourses there is no start and end time defined. Access to Obojobo Next modules then is defined purely on if students can access the external tool assessment or module item in your course.
+**Next:** Since Obojobo Next is only accessible to students through Webcourses there is no start and end time defined. Access to Obojobo Next modules then is defined purely on if students can access the external tool assessment or module item in your course.
 
 ## How do I see student performance scores and statistics?
 
-The Obojobo Classic repository has a few different interfaces which allow you to view how a student responded in an attempt, a breakdown of scores per question for an instance and a listing of attempt scores.
+**Classic:** The Obojobo Classic repository has a few different interfaces which allow you to view how a student responded in an attempt, a breakdown of scores per question for an instance and a listing of attempt scores.
 
-Currently these features are still in development for Obojobo Next. However you can reach out to us with a request for the data you're interested in and we can provide you with what you need.
+**Next:** Currently these features are still in development for Obojobo Next. However you can reach out to us with a request for the data you're interested in and we can provide you with what you need.
 
 ## How do I see / use public modules such as Info-Lit?
 
-Obojobo Classic has the "Public Library" which houses several ready-to-go modules that you can use in your course.
+**Classic:** Obojobo Classic has the "Public Library" which houses several ready-to-go modules that you can use in your course.
 
-In comparison, Obojobo Next has a "Module Library" which will serve the same purpose, but is still being built out as of the writing of this article.
+**Next:** In comparison, Obojobo Next has a "Module Library" which will serve the same purpose, but is still being built out as of the writing of this article.
 
 ## How do I create "Derivative Works"?
 
-In Obojobo Classic you were able to make a copy of a module in the Public Library which you could then edit as needed.
+**Classic:** In Obojobo Classic you were able to make a copy of a module in the Public Library which you could then edit as needed.
 
-In Obojobo Next you can do this by clicking on 'Module Library' at the top of the page, selecting the module you want to copy and then clicking on the "Copy this module" button.
+**Next:** In Obojobo Next you can do this by clicking on 'Module Library' at the top of the page, selecting the module you want to copy and then clicking on the "Copy this module" button.
 
 ## What question types are available?
 
-In Obojobo Classic you could create Multiple Choice questions, Short Answer questions and also embed Captivate or Materia content which would send a score back to Obojobo.
+**Classic:** In Obojobo Classic you could create Multiple Choice questions, Short Answer questions and also embed Captivate or Materia content which would send a score back to Obojobo.
 
-Currently Obojobo Next only has support for Multiple Choice questions, however development is underway for other types of questions including number input questions.
+**Next:** Currently Obojobo Next only has support for Multiple Choice questions, however development is underway for other types of questions including number input questions.
 
 ## How are assessments scored?
 
-In Obojobo Classic assessments have three possible grading methods:
+**Classic:** In Obojobo Classic assessments have three possible grading methods:
 
-The highest attempt score is the final module score (The default and significantly the most common scoring method used)
-The last attempt score is the final module score
-The average of all attempts is the final module score
+* The highest attempt score is the final module score (The default and significantly the most common scoring method used)
+* The last attempt score is the final module score
+* The average of all attempts is the final module score
 
-In Obojobo Next there are two ways to handle scoring. The default and easiest option is equivalent to the way the highest attempt score method worked in Obojobo Classic - the highest attempt score will be the student's overall final module score.
+**Next:** In Obojobo Next there are two ways to handle scoring.
 
-Optionally you can enable threshold pass/fail type scoring, which lets you define what the final module score should be based on a student's highest attempt score. For example, you can require that students score at least a threshold of 80% or more on an assessment attempt and grant them a final module score of 100% if they achieve this and a 0% if they don't. You can find all of the options by navigating to the Assessment section of your Obojobo Module and scrolling down to the Assessment Scoring section.
+* The default and easiest option is equivalent to the way the highest attempt score method worked in Obojobo Classic - the highest attempt score will be the student's overall final module score.
+* Optionally you can enable threshold pass/fail type scoring, which lets you define what the final module score should be based on a student's highest attempt score. For example, you can require that students score at least a threshold of 80% or more on an assessment attempt and grant them a final module score of 100% if they achieve this and a 0% if they don't. You can find all of the options by navigating to the Assessment section of your Obojobo Module and scrolling down to the Assessment Scoring section.
 
-The last attempt and average of all attempt scoring methods don't exist in Obojobo Next as these options were rarely used.
+> The last attempt and average of all attempt scoring methods don't exist in Obojobo Next as these options were rarely used.
+
+## Can Obojobo Classic modules be imported into Obojobo Next?
+
+No - Both systems are independent and differentiated enough that classic modules can't be automatically imported.
 
 # Features at a glance:
 
