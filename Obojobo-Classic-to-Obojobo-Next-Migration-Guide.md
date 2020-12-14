@@ -6,23 +6,29 @@ If you're familiar with Obojobo Classic this guide can help you figure out how t
 
 In Obojobo Classic you can log in directly to the "Repository" at http://obojobo.ucf.edu/repository.
 
-For Obojobo Next you'll instead access your "Dashboard" via Webcourses, but first you'll need to add the navigation item to your course sidebar. Go into the settings page for your course, then click on the Navigation tab. Find "Obojobo Next" in the list at the bottom (the items hidden from students) and drag it up to where you want in the list at the top. Once completed you can click on 'Obojobo Next' in the navigation menu to access your Dashboard.
+For Obojobo Next you'll instead access your "Dashboard" via Webcourses, but first you'll need to add the navigation item to your course sidebar.
+
+1. Go into the settings page for your course, then click on the Navigation tab.
+1. Find "Obojobo Next" in the list at the bottom (the items hidden from students) and drag it up to where you want in the list at the top.
+1. Once completed you can click on 'Obojobo Next' in the navigation menu to access your Dashboard.
 
 ## As an instructor how do I embed Obojobo in my course?
 
-In Obojobo Classic there are two ways to embed your Obojobo content. You can provide students with a link (like https://obojobo.ucf.edu/view/1234) or you can create an external tool assignment or module item in your Webcourses course.
+In Obojobo Classic there are two ways to embed your Obojobo content. You can provide students with a link (like https://obojobo.ucf.edu/view/123xyz) or you can create an external tool assignment or module item in your Webcourses course. When creating an external tool assignment/module item you'll want to look for **"Obojobo Classic"** in the list.
 
-In Obojobo Next there is no direct link to the module, instead you'll create an external tool assignment or module item in Webcourses.
+In Obojobo Next there is no direct link to the module, instead you'll create an external tool assignment or module item in Webcourses. When creating an external tool assignment/module item you'll want to look for **"Obojobo Next"** in the list.
 
 ## How do I update modules I've authored?
 
-If you've authored content in Obojobo Classic you may be familiar with Learning Objects and Instances. Your modules in Obojobo Classic are referred to as Learning Objects - to use these in a course you would need to "Finalize" your modules. Once a module is finalized it's released as a new version (1.0, 2.0, 3.0, etc). From these finalized Learning Objects you would create Instances, which function as the use of your Learning Object in a course.
+If you've authored content in Obojobo Classic you may be familiar with _Learning Objects_ and _Instances_. Your modules in Obojobo Classic are referred to as Learning Objects - to use these in a course you would need to "Finalize" your modules. Once a module is finalized it's released as a new version (1.0, 2.0, 3.0, etc). From these finalized Learning Objects you would create Instances, which function as the use of your Learning Object in a course.
 
 To update your modules in Obojobo Classic you would need to start a new version of your Learning Object. Once completed, you can then create new instances which reference the new version of your Learning Object. If you've embedded those instances in your Webcourses course you can then replace them with the newer instance.
 
-Obojobo Next simplifies this and has slightly different terminology. In Obojobo Next you create Modules ("Learning Objects" in Obojobo Classic terminology). However there is no concept of instances. Any embedded module points to the current live version of the module. That means if you need to update your module you can simply make a change and from that point forward all students will see the newer module content.
+Obojobo Next simplifies this and has slightly different terminology. In Obojobo Next you create _Modules_ ("Learning Objects" in Obojobo Classic terminology). However there is no concept of instances. Any embedded module points to the current live version of the module. That means if you need to update your module you can simply make a change and from that point forward all students will see the newer module content.
 
-While this is much more flexible, it's worth noting that you'll want to be careful not to break existing content since students will experience any accidentally saved mistakes. If you'd like to replicate the workflow of Obojobo Classic, you can create a copy of any live module and make edits to the copy (When editing, go to File in the toolbar and select Make a copy...). Then once you are satisfied with the changes, overwrite the contents of your live module with the contents of the edited copy. To do this, edit the copy, then go to File in the toolbar and select Download > JSON Document (.json). Then edit the original live module and select File > Import from file..., and select the JSON document downloaded in the previous step.
+While this is much more flexible, it's worth noting that you'll want to be careful not to break existing content since students will experience any accidentally saved mistakes.
+
+> If you'd like to replicate the workflow of Obojobo Classic, you can create a copy of any live module and make edits to the copy (When editing, go to **File** in the toolbar and select **Make a copy...**). Then once you are satisfied with the changes, overwrite the contents of your live module with the contents of the edited copy. To do this, edit the copy, then go to **File** in the toolbar and select **Download > JSON Document (.json)**. Then edit the original live module and select File > Import from file..., and select the JSON document downloaded in the previous step.
 
 ## How do the modules differ between the two systems?
 
