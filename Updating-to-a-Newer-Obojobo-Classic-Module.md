@@ -1,6 +1,6 @@
 # Obojobo Classic Module Versions
 
-If you're using a module from the public library, the author may wish to update that module.  Obojobo Classic was designed to not auto-update any modules you put in your course to prevent issues that could arise from uncontrolled changes in your course (content changes, flaws in updates, etc).  Unfortunately, that means when an older module is found to be incorrect, or contains a media asset that is no longer available, you will need to proactively update your module.
+If you're using a module from the Community Library, the author may wish to update that module.  Obojobo Classic was designed to not auto-update any modules you put in your course to prevent issues that could arise from uncontrolled changes in your course (content changes, flaws in updates, etc).  Unfortunately, that means when an older module is found to be incorrect, or contains a media asset that is no longer available, you will need to proactively update your module.
 
 # Retiring Flash
 
