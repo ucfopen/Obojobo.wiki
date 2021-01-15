@@ -1,13 +1,12 @@
 # Obojobo Classic Module Versions
 
-If you're using a module from the Community Library, the author may wish to update that module.  Obojobo Classic was designed to not auto-update any modules you put in your course to prevent issues that could arise from uncontrolled changes in your course (content changes, flaws in updates, etc).  Unfortunately, that means when an older module is found to be incorrect, or contains a media asset that is no longer available, you will need to proactively update your module.
+If you're using a module from the Community Library, the author may wish to update that module.  Obojobo Classic was designed to prevent unknown changes from occurring to your course, so it's modules will never auto-update.  Unfortunately, that means when an older module is found to be incorrect, or contains media that is no longer usable, you will need to proactively update your module.
+
+> Note: Obojobo Next versions work differently.
 
 # Retiring Flash
 
-The retiring of Flash is both welcomed, and a huge burden for content creators.  The Information Fluency Modules that are so popular in Obojobo Classic have made use of Flash in the past.  Aware of the issues, the UCF Librarians worked hard last year to fully replace all the Flash in their modules.  They did reach out through multiple channels to warn faculty about the expired Flash modules, and how to update.  But it's entirely reasonable that never made it to you or fell to the bottom of your inbox.  Due to the intentional design choices in Obojobo to not automatically update your course content, faculty will need to update their own courses manually.  The steps are outlined below.
-
-
-> Note: Obojobo Next versions work differently.
+The retiring of Flash is both welcomed, and a huge burden for content creators.  The Information Fluency Modules that are so popular in Obojobo Classic made use of Flash in the past.  Aware of the issues, the UCF Librarians worked hard last year to fully replace Flash in their modules.  They did reach out through multiple channels to warn faculty about the expired Flash modules, but it's entirely reasonable that they missed you or it simply was lost in the noise. Faculty will need to update their own courses manually.  The steps are outlined below.
 
 # Infolit Module Updates
 
