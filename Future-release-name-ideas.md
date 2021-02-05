@@ -40,3 +40,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 12. Garnet (dev/14)
 13. Magnetite (dev/15 Jacob)
 14. Connemara Marble (dev/16 Ian)
+15. Peridot (dev/17 Zach)
