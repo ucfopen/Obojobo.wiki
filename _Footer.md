@@ -4,4 +4,4 @@ Obojobo is a UCF open source project.
 
 [Documentation](https://ucfopen.github.io/Obojobo-Docs/) || [Obojobo on Github](https://github.com/ucfopen/Obojobo) || [About UCF Open](https://ucfopen.github.io/)
 
-<img src="https://svgshare.com/s/UAv">
+<img src="https://svgshare.com/i/UAv.svg">
