@@ -1,4 +1,4 @@
-<a href="https://ucfopen.github.io/"><img height="60px" src="https://ucfopen.github.io/img/ucfopen-logo.svg" alt="UCF Open Logo"></a>
+<a href="https://ucfopen.github.io/"><img height="60px" src="https://ucfopen.github.io/img/ucfopen-logo-invert.svg" alt="UCF Open Logo"></a>
 
 Obojobo is a UCF open source project.
 
