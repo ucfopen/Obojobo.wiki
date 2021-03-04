@@ -29,25 +29,9 @@
 
 # Releases
 
-* Releases are held in two week sprints:
+Releases are held in three week sprints:
 
-| Day |   | Task |
-| --- | --- | --- |
-| Week 1 - Dev & Review |
-| 1 | Monday | Push previous release to prod, begin next release |
-| 2 | Tuesday | |
-| 3 | Wednesday | Cohort meeting 1 – How is it going? |
-| 4 | Thursday | |
-| 5 | Friday | |
-| Week 2 - Dev & Review |
-| 6 | Monday | |
-| 7 | Tuesday | |
-| 8 | Wednesday | Cohort meeting 2 – How is it going? |
-| 9 | Thursday | |
-| 10 | Friday | Package up release, create release notes, organize next release |
-| Week 3 - Testing, Release, Cleanup Week |
-| 11 | Monday | Push to QA, Recover any stale issues, file new issues into milestones |
-| 12 | Tuesday | |
-| 13 | Wednesday | Bug Safari? Cohort meeting 3 – What do we need to drop?, last minute issues, concerns, etc. Add docs. |
-| 14 | Thursday | Bug Safari, cut features as needed. Add docs. |
-| 15 | Friday | Package up release, create release notes, organize next release |
+* Week 1: Development begins on a new release.
+* Week 2: Development on the release continues.
+* Week 3: This week is focused on testing and reviewing. During this week we'll publish the new release and update UCF's production server with the final tagged release.
+
