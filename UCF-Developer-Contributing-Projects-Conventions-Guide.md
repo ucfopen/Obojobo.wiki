@@ -9,12 +9,11 @@
 * Only work on issues in the upcoming release milestone. 
 * Exception: If the upcoming release milestone has no unassigned issues you can work on features in the next release milestone.
 * Make sure to assign yourself to the issue that you're working on. If you abandon the issue remove yourself as the assignee.
-* After working on an issue you must submit one PR review on an issue that doesn't have two approved reviews yet (unless none exist).
 
 # Creating pull requests
 
 * Pull requests should be created from your fork.
-* If you know the dev branch it should be under assign the base to that dev branch. Otherwise, leave as master and the project managers will re-assign as desired.
+* Assign the base to the dev branch for the release you're working on.
 * In the description write "Fixes #IssueNumber" on the first line if this PR will fix an issue.
 * Assign "ucfopen/obojobo-next-devs" as the Reviewer
 
