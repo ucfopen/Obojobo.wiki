@@ -21,7 +21,7 @@ You can use `hub pr list --base dev/8-onyx --state closed --format "- [#%I](%U) 
 
 Counting the lines of code requires a clean git working tree (including untracked files).  To skip checking out a new copy,  **-WARNING this will delete unsaved changes-**, use `git clean -xdf` to remove all the files that shouldn't be counted.
  
-Building a list of contributors: move to `git log --pretty=format:"%an" master..<branch_name> | sort | uniq `
+Building a list of contributors: move to `git log --pretty=format:"%an" origin/master..origin/<branch_name> | sort | uniq `
 
 To generate the code statistics, brew install cloc and make sure the git repository is squeaky clean with `git clean -dfx`.  Then run `cloc ./ --hide-rate --by-percent cmb --read-lang-def=cloc-type-definitions.txt`
 
