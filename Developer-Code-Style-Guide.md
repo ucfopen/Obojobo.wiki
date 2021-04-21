@@ -125,13 +125,31 @@ onClick(event) {
 * Functional stateless components should always be named, for example:
 
 ```javascript
-const NamedFunction = props => { ... }
+const NamedFunction = ({propA, propB}) => { ... }
 export default NamedFunction
 ```
 
 ## Arrow functions
 
 Use arrow functions (`() => { ... }`) when possible instead of the older `function() { ... }` syntax. [There is a difference in scope between these two syntaxes to be aware of](https://medium.com/tfogo/advantages-and-pitfalls-of-arrow-functions-a16f0835799e).
+
+## Prefer destructured props
+
+When passing props to a functional component, its cleaner to define them in the method as a destructed object rather than access them from the props object.
+
+Example: **Don't do this!**
+
+```js
+const Results = (props) => <div>{`${props.userName} your score is ${props.score}`}</div>
+export default Results
+```
+
+Instead, **do this**:
+
+```js
+const Results = ({userName, score}) => <div>{`${userName} your score is ${score}`}</div>
+export default Results
+```
 
 ## Ternary vs If/else vs Switch
 
