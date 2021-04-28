@@ -67,8 +67,9 @@ Follow the same procedure outlined in **Release Candiate > Tagging** as above, e
 # Get the word out
 
 * Github Release notes published
-* post on twitter obojobo account @Obojobo
+* Post on twitter obojobo account @Obojobo
 * Retweet from @UCFDigitalLearn
-* basecamp mailing list
-* send message to UCF Instructional Designers (ID-LST Processes Team)
+* Basecamp mailing list
+* Send message to UCF Instructional Designers (ID-LST Processes Team)
 * Post in UCFOpen Slack Obojobo Channel
+* Make update in Obojobo Sandbox Webcourses course
