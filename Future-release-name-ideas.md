@@ -43,5 +43,5 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 16. Opal (dev/18 Elli)
 17. Serendibite (dev/19 Walid)
 18. Tanzanite (dev/20 Mauricio)
-19. (dev/21)
+19. Beryl (dev/21 Sergio)
 20. (dev/22)
