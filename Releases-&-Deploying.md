@@ -59,9 +59,9 @@ If issues are found, fix as needed and create a new alpha release. Once the rele
 ## Post-Release
 
 - Update the [project roadmap](https://tinyurl.com/obojobo-next-roadmap).
-- Publish release notes (Make sure to tag to the correct version)
+- Publish [release](https://github.com/ucfopen/Obojobo/releases) notes (Make sure to tag to the correct version)
 
-Get the word out:
+### Get the word out:
 
 - Send UCF Email to the internal Obojobo mailing list
 - Post on Twitter via the [@obojobo](https://twitter.com/obojobo) account
