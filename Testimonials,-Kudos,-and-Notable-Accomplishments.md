@@ -1,5 +1,5 @@
 
-## Dr Zhongzhou Chen 
+## Dr. Zhongzhou Chen - UCF Faculty
 
 This is an excerpt from Dr. Chen's acceptance for the UCF 2021 [AIM High Impact Award](https://digitallearning.ucf.edu/ilab/aim/ucf-aim-high/). Here are links to his [UCF Faculty Profile](https://sciences.ucf.edu/physics/person/zhongzhou-chen/) 
 
