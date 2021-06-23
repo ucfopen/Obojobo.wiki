@@ -43,6 +43,7 @@ Deploy the app on UCF's QA server:
 - Push the tag: `git push && git push upstream vX.Y.Z-alpha.N`
 - Confirm the packages are up in the [ucfopen package registry](https://github.com/orgs/ucfopen/packages/container/package/obojobo)
 - Start the deploy by [running the Deploy New App Version workflow](https://github.com/ucfcdl/obojobo-next-deploy/actions/workflows/deploy-new-app-version.yml) _(UCF Only Link)_
+- If there are migrations for the new release, run any migrations
 - Test the release on the QA server
 
 If issues are found, fix as needed and create a new alpha release. Once the release is good to go, it's time to deploy!
@@ -54,6 +55,7 @@ If issues are found, fix as needed and create a new alpha release. Once the rele
 - Confirm the packages are up in the [ucfopen package registry](https://github.com/orgs/ucfopen/packages/container/package/obojobo)
 - Ping #deploy-alert
 - Start the deploy by [running the Deploy New App Version workflow](https://github.com/ucfcdl/obojobo-next-deploy/actions/workflows/deploy-new-app-version.yml) _(UCF Only Link)_
+- If there are migrations for the new release, run any migrations
 - Ensure release is working on production
 
 ## Post-Release
