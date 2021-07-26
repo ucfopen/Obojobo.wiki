@@ -46,3 +46,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 19. Beryl (dev/21 - Sergio)
 20. Aquamarine (dev/22 - Jacob)
 21. Rose Quartz (dev/23 - Zach)
+22. Sunstone (dev/24 - Walid)
