@@ -53,7 +53,7 @@ If issues are found, fix as needed and create a new alpha release. Once the rele
 - Run the `yarn release:tag` command to make a new alpha release (for example, `12.2.0`)
 - Push the tag: `git push && git push upstream vX.Y.Z`
 - Confirm the packages are up in the [ucfopen package registry](https://github.com/orgs/ucfopen/packages/container/package/obojobo)
-- Ping #deploy-alert
+- Ping #deploy-alert _(UCF Only Resource)_
 - Start the deploy by [running the Deploy New App Version workflow](https://github.com/ucfcdl/obojobo-next-deploy/actions/workflows/deploy-new-app-version.yml) _(UCF Only Link)_
 - If there are migrations for the new release, run any migrations
 - Ensure release is working on production
