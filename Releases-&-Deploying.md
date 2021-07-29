@@ -67,7 +67,5 @@ If issues are found, fix as needed and create a new alpha release. Once the rele
 
 - Send UCF Email to the internal Obojobo mailing list
 - Post on Twitter via the [@obojobo](https://twitter.com/obojobo) account
-- Retweet from [@ucfdigitallearn](https://twitter.com/ucfdigitallearn)
-- Send a message to the UCF Instructional Designers (ID-LST Processes Team)
 - Post in the UCFOpen Slack Obojobo Channel
 - Make a new announcement post in the [Obojobo Sandbox Webcourses course](https://webcourses.ucf.edu/courses/1271409/announcements) _(UCF Only Link)_
