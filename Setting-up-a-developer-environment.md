@@ -8,7 +8,7 @@ You're going to need Node and Yarn.  We highly suggest using [nvm](https://githu
 
 ## Suggested Setup Steps
 
-1. Install [nvm](https://github.com/nvm-sh/nvm) using [homebrew](https://brew.sh/) (highly suggest not installing node or yarn directly via homebrew)
+1. Install [nvm](https://github.com/nvm-sh/nvm) using [homebrew](https://brew.sh/) (highly suggest not installing node or yarn directly via homebrew) (UCF Developers, make sure you add nvm to your shell profile, see note below)
 2. Install the version of node used by obojobo (check `engines` directive in [package.json](https://github.com/ucfopen/Obojobo/blob/master/package.json))
 3. Install [yarn](https://classic.yarnpkg.com/en/) using npm `npm install -g yarn`
 4. Install [Docker for Mac](https://www.docker.com/get-started) (to run a [PostgreSQL](https://www.postgresql.org/) [container](https://hub.docker.com/_/postgres) in step 7)
@@ -24,6 +24,18 @@ You're going to need Node and Yarn.  We highly suggest using [nvm](https://githu
 * If jest starts to report a **TON** of errors that look like it all of a sudden doesn't understand `import`, delete node_modules and run yarn 
  install. If it persists, try to Stash your changes and clean up untracked files with `git clean -dxn` (remove `n` to actually delete).  If it still persists, delete all contents of the packages directory and use git reset or git checkout to get them back.
 * You may wish to look into some [self-signed localhost cert warning workarounds](https://stackoverflow.com/questions/7580508/getting-chrome-to-accept-self-signed-localhost-certificate)
+
+### Add NVM to your shell
+
+* When installing NVM you'll need to add NVM paths to your bash_profile (or zsh profile). Here's an example:
+
+```
+#nvm
+export NVM_DIR="$HOME/.nvm"
+  [ -s "/Users/<Your NID>/brew/opt/nvm/nvm.sh" ] && . "/Users/<Your NID>/brew/opt/nvm/nvm.sh"  # This loads nvm
+  [ -s "/Users/<Your NID>/brew/opt/nvm/etc/bash_completion" ] && . "/Users/<Your NID>/brew/opt/nvm/etc/bash_completion"  # This loads nvm bash_completion
+```
+
 
 ## Lay of the Land
 
