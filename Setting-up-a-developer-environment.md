@@ -27,7 +27,7 @@ You're going to need Node and Yarn.  We highly suggest using [nvm](https://githu
 
 ### Add NVM to your shell
 
-* When installing NVM you'll need to add NVM paths to your bash_profile (or zsh profile). Here's an example:
+* When installing NVM you'll need to add NVM paths to your bash_profile (or zsh profile). Here's an example for UCF developers:
 
 ```
 #nvm
