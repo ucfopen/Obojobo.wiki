@@ -21,7 +21,7 @@
 ## Before You Release
 
 - Ensure the latest dev branch is happy (All tests pass, 100% coverage, no linter errors)
-- Test Heroku Deploy
+- Test Heroku Deploy (select the branch in the Code page, click the Heroku button with the branch selected)
 - Obojobo-Docs PRs are in a final state to be reviewed
 - Latest dev branch has been tested on QA (especially testing data migrations from a previous version)
 - Write and post draft release notes for the latest version, ready to be published
