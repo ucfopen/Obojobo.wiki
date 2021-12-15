@@ -48,3 +48,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Rose Quartz (dev/23 - Zach)
 * Sunstone (dev/24 - Walid)
 * Bixbite (dev/25 - Mauricio)
+* Neon Apatite (dev/26 - Steve)
