@@ -13,7 +13,6 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Agate (Elli)
 * Sapphire (Elli)
 * Sodalite (Elli)
-* Pyrite (Elli)
 * Labradorite (Elli)
 * Citrine (Elli)
 * Hematite (Elli)
@@ -49,3 +48,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Sunstone (dev/24 - Walid)
 * Bixbite (dev/25 - Mauricio)
 * Neon Apatite (dev/26 - Steve)
+* Pyrite (dev/26 - Elli)
