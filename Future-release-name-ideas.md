@@ -20,7 +20,6 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Magnetite (Jacob)
 * Iolite (Brandon)
 * Lepidolite (Brandon)
-* Howlite (Brandon)
 * Sphalerite (Brandon)
 * Angelite (Brandon)
 * Fluorite (Brandon)
@@ -55,3 +54,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Pyrite (dev/27 - Elli)
 * Jadeite (dev/28 - Jacob B)
 * Sodalite (dev/29 - Elli)
+* Howlite (dev/30 - Brandon)
