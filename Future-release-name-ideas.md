@@ -55,3 +55,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * Jadeite (dev/28 - Jacob B)
 * Sodalite (dev/29 - Elli)
 * Howlite (dev/30 - Brandon)
+* Taconite (dev/31 - Viggie)
