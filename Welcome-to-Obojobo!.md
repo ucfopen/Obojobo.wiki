@@ -27,6 +27,7 @@ If you get stuck here is a outdated but still helpful guide through the issue [W
 2. Navigate Obojobo and find where the relevant code is
 3. Make your edits
 4. Test those edits and write unit tests if needed
+5. Open a PR and wait for others to review
 
 
 ### Unit Tests
