@@ -6,16 +6,26 @@ If you are reading this you are likley a new developer joining our project. Oboj
 Before you can start working you need to set up your environment
 [Setting up a Developer Environment](https://github.com/ucfopen/Obojobo/wiki/Setting-up-a-developer-environment)
 
-You will also need 
+Additionally some extras that may help you are
+* [React Developer Tools](https://react.dev/learn/react-developer-tools)
 
 ## Navigating Obojobo
+Obojobo is a lot of files, heres a few resources to help you find what you need
 ![Obojobo Architecture](https://user-images.githubusercontent.com/73479/118989994-81bb7380-b950-11eb-8632-a94ae3704827.png)
+Most everything will be in ObojoboNext / packages / app , unless you are fixing an obonode
 
 ## Your First Test Issue
+The first issue new developers are assigned is this training issue [Red Alert](https://github.com/ucfopen/Obojobo/issues/89)
 
-[Walkthrough of the Training Issue](https://github.com/ucfopen/Obojobo/wiki/UCF:-Walkthrough-of-the-Training-Issue)
+If you get stuck here is a outdated but still helpful guide through the issue [Walkthrough of the Training Issue](https://github.com/ucfopen/Obojobo/wiki/UCF:-Walkthrough-of-the-Training-Issue)
 
 ## Fixing Issues
+
+1. Assign Yourself the Issue on Github
+2. 
+
+### Unit Tests
+
 
 Keep in mind the [Developer Code Style Guide](https://github.com/ucfopen/Obojobo/wiki/Developer-Code-Style-Guide) when writing and editing code.
 
@@ -27,8 +37,8 @@ As a new developer theres alot of words out there you may not have heard before.
 ### Terms
 * Obojobo
 * Repository
-* obonode
-* obochunks
+* Obonode
+* Obochunks
 * PR - Pull Request
 
 ### Tools
