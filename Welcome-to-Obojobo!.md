@@ -6,8 +6,10 @@ If you are reading this you are likley a new developer joining our project. Oboj
 Before you can start working you need to set up your environment
 [Setting up a Developer Environment](https://github.com/ucfopen/Obojobo/wiki/Setting-up-a-developer-environment)
 
-Additionally some extras that may help you are
+Additionally some extras that may help you to install are
 * [React Developer Tools](https://react.dev/learn/react-developer-tools)
+* Code Spell Checking VS Extension
+* Live Share VS Extentsion
 
 ## Navigating Obojobo
 Obojobo is a lot of files, heres a few resources to help you find what you need
@@ -22,7 +24,10 @@ If you get stuck here is a outdated but still helpful guide through the issue [W
 ## Fixing Issues
 
 1. Assign Yourself the Issue on Github
-2. 
+2. Navigate Obojobo and find where the relevant code is
+3. Make your edits
+4. Test those edits and write unit tests if needed
+
 
 ### Unit Tests
 
@@ -40,6 +45,7 @@ As a new developer theres alot of words out there you may not have heard before.
 * Obonode
 * Obochunks
 * PR - Pull Request
+* VS - Visual Studio
 
 ### Tools
 * 	React Js: [Component based JS library used to make Obojobo](https://reactjs.org/)
