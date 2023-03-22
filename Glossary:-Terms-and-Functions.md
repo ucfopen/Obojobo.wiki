@@ -4,8 +4,14 @@
 
 most of the code is found under src/scripts/
 
+<img width="364" alt="image" src="https://user-images.githubusercontent.com/112724541/226910603-22a148c2-c40c-471e-a920-a1ff2d1206c5.png">
+
+
 ### Viewer:
+
 ### Oboeditor:
+
+### Common
 
 ## Obojobo-express
 
