@@ -14,8 +14,23 @@ most of the code is found under src/scripts/
 ### Common
 
 ## Obojobo-express
+Here is where you will find server side files like migrations, models, routes, and Util files
+
+## Obojobo-module-selector
 
 ## Obojobo-repository
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/112724541/226913593-3ff48534-4bb9-4974-91d4-071d61e6a5b9.png">
+
+The Repository is where you will find code related the dashboard
+
+### Server
+
+This is where the back end related, migration files, and stores are found
+
+### Shared
+
+This is where the front end and related components are found
 
 # Packages/Obonode 
 Here is where all the Chunks hang out. The two main parts are the editor and viewer files in each chunk, but below is a diagram of the types of files typically in each chunks folder.
