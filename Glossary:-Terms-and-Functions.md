@@ -12,8 +12,9 @@ most of the code is found under src/scripts/
 ## Obojobo-repository
 
 # Packages/Obonode 
-Here is where all the Chunks hang out
-<img width="371" alt="image" src="https://user-images.githubusercontent.com/112724541/226908550-3ddc9f70-1f4e-4156-b051-c828b4addae8.png">
+Here is where all the Chunks hang out. The two main parts are the editor and viewer files in each chunk, but below is a diagram of the types of files typically in each chunks folder.
+
+<img width="371" alt="obo chunk diagram" src="https://user-images.githubusercontent.com/112724541/226908550-3ddc9f70-1f4e-4156-b051-c828b4addae8.png">
 
 
 ## obojobo-chunks-...
