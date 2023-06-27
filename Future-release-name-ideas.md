@@ -1,4 +1,4 @@
-Obojobo releases are named after rocks, minerals and gem stones. Place ideas here for future names.
+Obojobo releases are named after rocks, minerals and gem stones. Place ideas here for future names. In a pinch, refer to [Wikipedia](https://en.wikipedia.org/wiki/List_of_minerals)
 
 # Names ready to use
 
