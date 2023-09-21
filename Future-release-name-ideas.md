@@ -53,3 +53,4 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * [Howlite](https://en.wikipedia.org/wiki/Howlite) (dev/30 - Brandon)
 * [Taconite](https://en.wikipedia.org/wiki/Taconite) (dev/31 - Viggie)
 * [Pigeonite](https://en.wikipedia.org/wiki/Pigeonite) (dev/32 - Morgan)
+* [Serpierite](https://en.wikipedia.org/wiki/Serpierite) (dev/33 - Rachel)
