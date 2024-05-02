@@ -20,6 +20,7 @@ Obojobo releases are named after rocks, minerals and gem stones. Place ideas her
 * [Sphalerite](https://en.wikipedia.org/wiki/Sphalerite) (Brandon)
 * [Angelite](https://en.wikipedia.org/wiki/Angelite) (Brandon)
 * [Fluorite](https://en.wikipedia.org/wiki/Fluorite) (Brandon)
+* [Vivianite](https://en.wikipedia.org/wiki/Vivianite) (Brandon)
 
 # Used Names
 
